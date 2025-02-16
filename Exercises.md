@@ -75,11 +75,12 @@ Due to these reasons, for iteration-based projects, effort and cost estimates ar
 
 ![image](https://github.com/user-attachments/assets/3f54e2ab-4362-4a89-8401-74fcd0f671b1)
 
-I made this comparison factor chart based on what I learned
-![image](https://github.com/user-attachments/assets/e26d0498-9fe1-4efc-ba7e-22aa488ddb24)
 
 I also provide a summarised comparison table mostly as a note for a qicuk recall before the midterm 
 
-![image](https://github.com/user-attachments/assets/4d021cbf-e313-4970-a732-b94bc2e02781)
+![image](https://github.com/user-attachments/assets/48ca849b-8b21-4f9f-9e84-3fda732bc07d)
+
+I made this comparison factor chart based on the general ideas I learned. Please note that performance ratings (out of 10) are based on my assumptions and imaginations and are not real numbers with reference! 
+![image](https://github.com/user-attachments/assets/e26d0498-9fe1-4efc-ba7e-22aa488ddb24)
 
 
