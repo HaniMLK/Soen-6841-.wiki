@@ -59,6 +59,6 @@ The challenge is that I realised I wasn't good at CM chapter 5. Although, I stud
 This week, I studied for the midterm. I learned a lot because I dived into a lot of details specially by reading the book, and started taking short notes, making diagrams and bullet point notes to review before the exam. Reading materials were 6 chapters. 
 
 ## Goals for the Next Week
-I’ll take a look at the 2nd deliverable requirements for the project before our group meeting. We’ll probably plan to work online because one of our teammates won't be available in person. So, next week, our team collaborates to work on Deliverable 2 of the project and also on the pitch together.  
- 
+I’ve already reviewed the 2nd deliverable requirements for the project this week. I also collaborated with the team to plan for a meeting next week.As a result, our team will probably plan to work online exceptionally because one of our teammates won't be available in person. So, next week, our team collaborates to work on Deliverable 2 of the project and also practicing  the pitch together.  During the week, we’ll go through the phase 2 requirements, which focus on feasibility analysis, solution proposal, project planning, budgeting, and risk assessment in very detail.  A quick review for the project: A Crowdsourced Mental Health Data Platform, which aims to allow users to anonymously share their mental health experiences while providing aggregated insights for healthcare providers, researchers, and policymakers. We named it MindSafe and made a motto, mission and vision for it. You’ll hear more in the pitch from us.
+
 
