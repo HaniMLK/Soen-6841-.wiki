@@ -1,4 +1,4 @@
-## Welcome to the Week 2 Learning Journa 1
+## Welcome to the Learning Journa 3
 
 **Dates Rage of activities: 14 Feb - 21 Feb**
  
