@@ -1,5 +1,6 @@
-Dates Rage of activities: 24 Feb -16 March
-Date of the journal: 16 March
+**Dates Rage of activities: 24 Feb -16 March**
+
+**Date of the journal: 16 March**
 
 # Key Concepts Learned
 ![image](https://github.com/user-attachments/assets/67b7dace-3891-4f16-bf6d-87a92dab9d97)
